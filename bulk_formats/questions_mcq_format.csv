@@ -1,0 +1,6 @@
+question,question_hi,option1,option1_hi,option2,option2_hi,option3,option3_hi,option4,option4_hi,correct,marks,negative
+What is the capital of India?,,Mumbai,,Delhi,,Bangalore,,Chennai,,2,1,0.25
+Which planet is closest to the sun?,,Venus,,Mercury,,Earth,,Mars,,2,1,0.25
+What is the chemical symbol for Gold?,,Go,,Au,,Gd,,Ag,,2,1,0.25
+Which is the largest ocean in the world?,,Arctic Ocean,,Indian Ocean,,Pacific Ocean,,Atlantic Ocean,,3,1,0.25
+Who was the first President of India?,,Rajendra Prasad,,Dr. B.R. Ambedkar,,Jawaharlal Nehru,,Lal Bahadur Shastri,,1,1,0.25

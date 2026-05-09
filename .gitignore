@@ -1,0 +1,24 @@
+# Ignore uploaded candidate photos (binary, generated at runtime)
+uploads/photos/*
+!uploads/photos/.gitkeep
+
+# IDE / editor noise
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local override of config (developers may keep a config.local.php override)
+includes/config.local.php
+
+# Build artifacts (generated PDFs/PPTs are committed but Python caches are not)
+docs/__pycache__/
+docs/*.pyc
+__pycache__/
+
+# OS / temp
+*.log
+*.tmp
+nohup.out
